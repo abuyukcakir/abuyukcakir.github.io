@@ -50,14 +50,9 @@ Yazının devamı...
 | Görünüm | `assets/css/style.css` (renkler en üstte) |
 | Arama, tema düğmesi, filtre | `assets/js/site.js` |
 
-## İsteğe bağlı servisler
+## YouTube
 
-Hepsi `_config.yml`'de tek satırla açılır; boş bırakılırsa kapalıdır.
-
-- **E-posta aboneliği:** [buttondown.com](https://buttondown.com)'da ücretsiz hesap aç, kullanıcı adını `newsletter.buttondown`'a yaz.
-- **Ziyaretçi istatistiği:** [goatcounter.com](https://www.goatcounter.com)'da ücretsiz hesap aç, site kodunu `analytics.goatcounter`'a yaz. Çerez kullanmaz.
-- **Yorumlar:** Repo ayarlarından Discussions'ı aç, [giscus uygulamasını](https://github.com/apps/giscus) kur, [giscus.app](https://giscus.app)'ten aldığın dört değeri `comments.giscus` altına yaz.
-- **YouTube:** Kanal adresini `social.youtube`'a yaz; sosyal linklerde görünür.
+Kanal adresini `_config.yml` içinde `social.youtube`'a yazın; sosyal linklerde görünür.
 
 ### Yazılacaklar
 

@@ -42,27 +42,6 @@ license:
   name: CC BY-NC 4.0
   url: https://creativecommons.org/licenses/by-nc/4.0/deed.tr
 
-# --- Optional services. Each feature turns on when its value is filled in. ---
-
-# Email subscription via Buttondown (https://buttondown.com).
-# Set to your Buttondown username. Empty: the subscribe box offers RSS only.
-newsletter:
-  buttondown:
-
-# Privacy-friendly analytics via GoatCounter (https://www.goatcounter.com).
-# Set to your site code (the "xyz" in xyz.goatcounter.com). Empty: no analytics.
-analytics:
-  goatcounter:
-
-# Comments via Giscus (https://giscus.app), stored in GitHub Discussions.
-# Fill in all four values from giscus.app. Empty: no comments.
-comments:
-  giscus:
-    repo:
-    repo_id:
-    category:
-    category_id:
-
 # --- Build ---
 
 permalink: date          # keeps existing URLs: /2022/06/21/slug.html
