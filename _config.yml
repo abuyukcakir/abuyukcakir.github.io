@@ -36,7 +36,7 @@ timezone: "Asia/Istanbul" # see https://en.wikipedia.org/wiki/List_of_tz_databas
 author:
   type      : # "person" (default), "organization"
   name      : Alican Büyükçakır
-  url       :
+  url       : /about-author.html
   avatar    : /assets/images/avatar.jpg
   bio       : Kafası karışık biri, çoğunuz gibi.
   email     :
@@ -199,6 +199,7 @@ defaults:
       license: true
       aside:
         toc: true
+      show_author_profile: true
       show_subscribe: true
       pageview: true
 
