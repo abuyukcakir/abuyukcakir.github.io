@@ -1,13 +1,18 @@
-# [TeXt  by kitian616](https://github.com/kitian616/jekyll-TeXt-theme)
-
-[![license](https://img.shields.io/github/license/kitian616/jekyll-TeXt-theme.svg)](https://github.com/kitian616/jekyll-TeXt-theme/blob/master/LICENSE)
-[![Gem Version](https://img.shields.io/gem/v/jekyll-text-theme.svg)](https://github.com/kitian616/jekyll-TeXt-theme/releases)
-[![Travis](https://img.shields.io/travis/kitian616/jekyll-TeXt-theme.svg)](https://travis-ci.org/kitian616/jekyll-TeXt-theme)
-[![Tip Me via PayPal](https://img.shields.io/badge/PayPal-tip%20me-1462ab.svg?logo=paypal)](https://www.paypal.me/kitian616)
-[![Tip Me via Bitcoin](https://img.shields.io/badge/Bitcoin-tip%20me-f7931a.svg?logo=bitcoin)](https://raw.githubusercontent.com/kitian616/jekyll-TeXt-theme/master/docs/assets/images/3Fkufxcw2xd8HnaRJBNK4ccdtkUDyyNu4V.jpg)
-
-
 # abuyukcakir.github.io
+
+Katartik Çaydanlık — https://abuyukcakir.github.io
+
+## Yerel önizleme
+
+Ruby 3.3 gerekir (GitHub Pages ile aynı sürüm):
+
+```sh
+brew install ruby@3.3
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+bundle config set --local path vendor/bundle
+bundle install
+bundle exec jekyll serve --livereload   # http://localhost:4000
+```
 
 ### Yazılacaklar
 
@@ -27,4 +32,4 @@
 - [ ] ?
 
 
-TeXt Theme is [MIT licensed](https://github.com/kitian616/jekyll-TeXt-theme/blob/master/LICENSE).
+Built on [TeXt Theme](https://github.com/kitian616/jekyll-TeXt-theme) by kitian616, which is [MIT licensed](https://github.com/kitian616/jekyll-TeXt-theme/blob/master/LICENSE).
