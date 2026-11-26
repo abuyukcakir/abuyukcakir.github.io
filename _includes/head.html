@@ -15,7 +15,24 @@
 {%- include head/favicon.html -%}
 
 {%- include snippets/prepend-baseurl.html path='/assets/css/main.css' -%}
-<link rel="stylesheet" href="{{ __return }}">
+<link rel="stylesheet" href="{{ __return }}" id="theme-light">
+{%- include snippets/prepend-baseurl.html path='/assets/css/main-dark.css' -%}
+<link rel="stylesheet" href="{{ __return }}" id="theme-dark" disabled>
+<script>
+  /* Light/dark theme: saved choice, else the system setting. Runs before first paint. */
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    var dark = saved ? saved === 'dark'
+      : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    window.__setTheme = function (isDark) {
+      document.getElementById('theme-light').disabled = isDark;
+      document.getElementById('theme-dark').disabled = !isDark;
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    };
+    window.__setTheme(dark);
+  })();
+</script>
 
 {%- include snippets/get-sources.html -%}
 {%- assign _sources = __return -%}

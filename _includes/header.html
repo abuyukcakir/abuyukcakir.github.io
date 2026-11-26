@@ -19,6 +19,7 @@
         {%- if site.search.provider -%}
           <button class="button button--secondary button--circle search-button js-search-toggle"><i class="fas fa-search"></i></button>
         {%- endif -%}
+        <button class="button button--secondary button--circle theme-button js-theme-toggle" title="Açık / koyu tema" aria-label="Açık / koyu tema"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
       </div>
       {%- if site.data.navigation.header -%}
       <nav class="navigation">
@@ -35,6 +36,7 @@
               <li class="navigation__item"><a href="{{ _nav_url }}">{%- if _item.title -%}{{ _item.title }}{%- else -%}{{ __return }}{%- endif -%}</a></li>
             {%- endif -%}
           {%- endfor -%}
+          <li><button class="button button--secondary button--circle theme-button js-theme-toggle" title="Açık / koyu tema" aria-label="Açık / koyu tema"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button></li>
           {%- if site.search.provider -%}
             <li><button class="button button--secondary button--circle search-button js-search-toggle"><i class="fas fa-search"></i></button></li>
           {%- endif -%}
@@ -43,3 +45,15 @@
       {%- endif -%}
     </div>
   </header>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.js-theme-toggle');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+        window.__setTheme(dark);
+        try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+      });
+    }
+  })();
+</script>
