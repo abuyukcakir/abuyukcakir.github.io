@@ -37,20 +37,13 @@ author:
   type      : # "person" (default), "organization"
   name      : Alican Büyükçakır
   url       :
-  avatar    : # path or url of avatar image (square)
+  avatar    : /assets/images/avatar.jpg
   bio       : Kafası karışık biri, çoğunuz gibi.
   email     :
   facebook  : # "user_name" the last part of your profile url, e.g. https://www.facebook.com/user_name
   twitter   : abuyukcakir # "user_name" the last part of your profile url, e.g. https://twitter.com/user_name
-  weibo     : # "user_id"   the last part of your profile url, e.g. https://www.weibo.com/user_id/profile?...
-  googleplus: # "user_id"   the last part of your profile url, e.g. https://plus.google.com/u/0/user_id
-  telegram  : # "user_name" the last part of your profile url, e.g. https://t.me/user_name
-  medium    : # "user_name" the last part of your profile url, e.g. https://medium.com/user_name
-  zhihu     : # "user_name" the last part of your profile url, e.g. https://www.zhihu.com/people/user_name
-  douban    : # "user_name" the last part of your profile url, e.g. https://www.douban.com/people/user_name
   linkedin  : alicanbuyukcakir # "user_name" the last part of your profile url, e.g. https://www.linkedin.com/in/user_name
   github    : abuyukcakir # "user_name" the last part of your profile url, e.g. https://github.com/user_name
-  npm       : # "user_name" the last part of your profile url, e.g. https://www.npmjs.com/~user_name
 
 
 ## => GitHub Repository (if the site is hosted by GitHub)
@@ -84,7 +77,7 @@ toc:
 ## => Markdown Enhancements
 ##############################
 ## Mathjax
-mathjax: true
+mathjax: false
 mathjax_autoNumber: # false (default), true
 
 ## Mermaid
@@ -196,6 +189,12 @@ defaults:
       type: posts
     values:
       layout: article
+      article_header:
+        type: overlay
+        theme: dark
+        background_color: '#203028'
+        background_image:
+          gradient: 'linear-gradient(135deg, rgba(34, 139, 87 , .4), rgba(139, 34, 139, .4))'
       sharing: true
       license: true
       aside:

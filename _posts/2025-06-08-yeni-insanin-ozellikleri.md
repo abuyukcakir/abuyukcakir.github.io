@@ -1,10 +1,6 @@
 ---
-layout: article
 title: Yeni İnsan'ın Özellikleri
 article_header:
-  type: overlay
-  theme: dark
-  background_color: '#203028'
   background_image:
     gradient: 'linear-gradient(135deg, rgba(170, 39, 39, 0.7), rgba(37, 143, 51, 0.92))'
     src: /assets/images/posts/ascended.jpg
