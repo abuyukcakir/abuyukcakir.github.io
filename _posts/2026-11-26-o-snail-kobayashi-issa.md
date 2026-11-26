@@ -1,5 +1,6 @@
 ---
 title: O Snail - Kobayashi Issa
+description: Fuji Dağı'na nasıl çıkılır?
 tags: poetry
 ---
 
