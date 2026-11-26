@@ -1,3 +1,23 @@
 /* start custom scss snippet */
 
+// Separate the post footer (author, subscribe, license) from the post body.
+.article__footer {
+  margin-top: map-get($spacers, 5) * 1.5;
+  padding-top: map-get($spacers, 4);
+  border-top: 1px solid $border-color-l;
+}
+
+.article__footer-label {
+  margin-bottom: map-get($spacers, 2);
+  font-size: map-get($base, font-size-xs);
+  font-weight: map-get($base, font-weight-bold);
+  color: $text-color-l;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.article__footer .author-profile {
+  margin-top: 0;
+}
+
 /* end custom scss snippet */
