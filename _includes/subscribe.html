@@ -1,16 +1,16 @@
 {%- assign _bd = site.newsletter.buttondown -%}
 <section class="subscribe" aria-label="Takip et">
-  <p class="subscribe__title">Yeni yazılardan haberdar ol</p>
+  <p class="subscribe__title">Yeni yazılardan haberdar olun</p>
   {%- if _bd -%}
-  <p class="subscribe__text">Yeni bir yazı demlendiğinde e-postana gelsin. Spam yok, istediğin an ayrılabilirsin.</p>
+  <p class="subscribe__text">Yeni bir yazı demlendiğinde e-postanıza gelsin. Spam yok, istediğiniz an ayrılabilirsiniz.</p>
   <form class="subscribe__form" action="https://buttondown.com/api/emails/embed-subscribe/{{ _bd }}" method="post" target="_blank">
-    <label class="visually-hidden" for="subscribe-email">E-posta adresin</label>
-    <input id="subscribe-email" type="email" name="email" placeholder="e-posta@adresin.com" required>
-    <button type="submit">Abone ol</button>
+    <label class="visually-hidden" for="subscribe-email">E-posta adresiniz</label>
+    <input id="subscribe-email" type="email" name="email" placeholder="e-posta adresiniz" required>
+    <button type="submit">Abone olun</button>
   </form>
-  <p class="subscribe__alt">ya da <a href="{{ '/feed.xml' | relative_url }}">RSS ile takip et</a></p>
+  <p class="subscribe__alt">ya da <a href="{{ '/feed.xml' | relative_url }}">RSS ile takip edin</a></p>
   {%- else -%}
-  <p class="subscribe__text">Yeni yazıları RSS okuyucunla takip edebilirsin.</p>
-  <a class="button" href="{{ '/feed.xml' | relative_url }}">{% include icon.html name="rss" %}<span>RSS ile takip et</span></a>
+  <p class="subscribe__text">Yeni yazıları RSS okuyucunuzla takip edebilirsiniz.</p>
+  <a class="button" href="{{ '/feed.xml' | relative_url }}">{% include icon.html name="rss" %}<span>RSS ile takip edin</span></a>
   {%- endif -%}
 </section>
