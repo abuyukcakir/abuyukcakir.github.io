@@ -2,6 +2,7 @@
 layout: default
 ---
 <article class="page container container--narrow">
+  {%- include toc.html part="side" -%}
   <header class="about-header">
     <img class="about-header__photo" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="128" height="128">
     <div>
@@ -10,7 +11,8 @@ layout: default
       {%- include social-links.html no_rss=true -%}
     </div>
   </header>
-  <div class="prose">
+  {%- include toc.html part="inline" -%}
+  <div class="prose" data-toc-source>
     {{ content }}
   </div>
 </article>

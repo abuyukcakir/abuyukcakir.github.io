@@ -42,6 +42,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 body {
   margin: 0;
@@ -284,6 +285,37 @@ a.tag:hover { color: var(--accent); border-color: var(--accent); }
 .toc li.toc__sub { margin-left: 1rem; list-style: circle; }
 .toc a { color: var(--muted); }
 .toc a:hover { color: var(--accent); }
+
+/* Sticky table of contents to the right of the article (wide screens only). */
+.post, .page { position: relative; }
+.toc-side { display: none; }
+@media (min-width: 76rem) {
+  .toc-side:not([hidden]) {
+    display: block;
+    position: absolute; top: 0; bottom: 0; left: 100%;
+    width: 13.5rem; margin-left: 1.5rem;
+  }
+  .toc--inline { display: none !important; }
+}
+.toc-side nav {
+  position: sticky; top: 6rem;
+  max-height: calc(100vh - 8rem); overflow-y: auto;
+  padding-right: .5rem;
+}
+.toc-side__title {
+  margin: .4rem 0 .75rem; color: var(--faint);
+  font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+}
+.toc-side ol { margin: 0; padding: 0; list-style: none; border-left: 1px solid var(--border); }
+.toc-side li { margin: 0; }
+.toc-side a {
+  display: block; margin-left: -1px; padding: .3rem 0 .3rem .85rem;
+  border-left: 2px solid transparent;
+  color: var(--muted); font-size: .85rem; line-height: 1.4;
+}
+.toc-side li.toc__sub a { padding-left: 1.6rem; font-size: .8rem; }
+.toc-side a:hover { color: var(--text); }
+.toc-side a[aria-current="true"] { color: var(--text); font-weight: 600; border-left-color: var(--brand); }
 
 /* ---------- Prose (post and page bodies) ---------- */
 

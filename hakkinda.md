@@ -8,6 +8,8 @@ redirect_from:
   - /about-author.html
 ---
 
+## Yazar hakkında
+
 Alican. 94 doğumlu. Aydınlı, Ankara'da yaşıyor.
 
 İlköğretim ve liseyi Aydın'da okudu. Bilkent Üniversitesi'nde Bilgisayar Mühendisliği bölümüne girdi, bitirdi, ve aynı bölümde yüksek lisansını tamamladı. Ardından University of Michigan'ın Computer Science and Engineering bölümüne doktora için kabul alıp ABD'ye gitti. İki sene Ann Arbor, MI'de yaşadıktan sonra doktorayı bırakıp ülkesine geri döndü. Şu anda Ankara'da bir yazılım firmasında full stack developer olarak çalışmakta.
@@ -16,7 +18,7 @@ Bir insan kendisini tanıtırken hep kariyer odaklı bilgileri ön plana çıkar
 
 Bana sorarsanız, beni gerçekten daha iyi tanımak için müktesebatımı meydana getiren bileşenleri, yıllar içinde beni ben yapan tesirleri anlamalısınız. Bu da ne okuduğum, ne izlediğim, kimlere sardığım, kısacası ne tükettiğimle alakalı. Bunların üzerine bir de insanın hayatında birtakım kırılma anları vardır, geleceği büyük ölçüde şekillendirirler. Bir özgeçmişte bunlara dair bir şey göremeyiz. Tüm bunları göz önüne alınca içimden daha samimi bir özgeçmiş yazmak geldi.
 
-## Daha samimi bir özgeçmiş
+### Daha samimi bir özgeçmiş
 
 Lisenin ilk yıllarında daha çok bilim kurgu ve fantastik edebiyat okurdu. Sonraları Modern Türk Edebiyatı'na giriş yaptı: Afili Filintalar, ve tabii İhsan Oktay Anar külliyatını okudu. Non-fiction olarak biraz Carl Sagan, Stephen Hawking'den popüler bilim, biraz da parapsikoloji, spiritualizm, ökültizm konuları. Fakat okudukları içinde G. G. Marquez'in Yüzyıllık Yalnızlık'ından, bir de İhsan Oktay Anar'ın Suskunlar'ından aldığı tadı başka kitaplardan almadı.
 
@@ -32,7 +34,7 @@ Yüksek lisans yıllarında el çizgileri okumayı öğrenmişti. O gün bu gün
 
 Evet. Böyle daha iyi oldu.
 
-## Bu site hakkında
+## Site hakkında
 
 Yazmak zihni akort etmektir, der Francis Bacon.
 Benim zihnim ise şu ünlü [flütle çalınan Titanik](https://youtu.be/X2WH8mHJnhM?t=18) videosundaki sesten hallice. Tam bir sirk anlayacağınız. Jordan Peterson "clean up your room" diyor ya, ben de işte buna binaen yaşamım boyunca hapis kalacağım odam olan zihnimi şöyle bir temizlemek, var olan clutter'ı bir toparlamak, ve hatta gereksiz fragment'ları yok etmek niyetiyle bu siteyi açtım.

@@ -2,6 +2,7 @@
 layout: default
 ---
 <article class="post container container--narrow">
+  {%- include toc.html part="side" -%}
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-meta">
@@ -29,12 +30,8 @@ layout: default
 
   {%- if page.series -%}{%- include series.html -%}{%- endif -%}
 
-  <details class="toc" data-toc hidden>
-    <summary>İçindekiler</summary>
-    <ol></ol>
-  </details>
-
-  <div class="post-content prose">
+  {%- include toc.html part="inline" -%}
+  <div class="post-content prose" data-toc-source>
     {{ content }}
   </div>
 

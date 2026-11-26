@@ -1,0 +1,21 @@
+{%- comment -%}
+  Table of contents, filled by site.js from h2/h3 headings in [data-toc-source].
+  part="side":   sticky column right of the article (wide screens), place as first child of the article.
+  part="inline": collapsible box above the text (narrow screens).
+  Shown when the page has 2+ headings; disable per page with `toc: false`.
+{%- endcomment -%}
+{%- unless page.toc == false -%}
+{%- if include.part == "side" -%}
+<aside class="toc-side" data-toc-side hidden aria-label="İçindekiler">
+  <nav>
+    <p class="toc-side__title">İçindekiler</p>
+    <ol></ol>
+  </nav>
+</aside>
+{%- else -%}
+<details class="toc toc--inline" data-toc hidden>
+  <summary>İçindekiler</summary>
+  <ol></ol>
+</details>
+{%- endif -%}
+{%- endunless -%}
