@@ -1,41 +1,30 @@
 <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-
-{%- include snippets/get-article-title.html article=page -%}
-<title>{%- if __return -%}{{ __return }} - {{ site.title }}{%- else -%}{{ site.title }}{%- endif -%}</title>
-
-<meta name="description" content="{%- if page.excerpt -%}{{ page.excerpt | strip_html | strip_newlines | strip | truncate: 160 }}{%- else -%}{{ site.description }}{%- endif -%}">
-<link rel="canonical" href="{%- include snippets/page-url.html -%}">
-
-{%- assign _paths_rss = site.paths.rss | default: site.data.variables.default.paths.rss -%}
-{%- include snippets/get-nav-url.html path=_paths_rss -%}
-<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ __return }}">
-
-{%- include head/favicon.html -%}
-
-{%- include snippets/prepend-baseurl.html path='/assets/css/main.css' -%}
-<link rel="stylesheet" href="{{ __return }}" id="theme-light">
-{%- include snippets/prepend-baseurl.html path='/assets/css/main-dark.css' -%}
-<link rel="stylesheet" href="{{ __return }}" id="theme-dark" disabled>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
-  /* Light/dark theme: saved choice, else the system setting. Runs before first paint. */
+  /* Theme before first paint: saved choice, else the system setting. */
   (function () {
-    var saved = null;
-    try { saved = localStorage.getItem('theme'); } catch (e) {}
-    var dark = saved ? saved === 'dark'
-      : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    window.__setTheme = function (isDark) {
-      document.getElementById('theme-light').disabled = isDark;
-      document.getElementById('theme-dark').disabled = !isDark;
-      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
-    };
-    window.__setTheme(dark);
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t !== 'dark' && t !== 'light') {
+      t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
   })();
 </script>
-
-{%- include snippets/get-sources.html -%}
-{%- assign _sources = __return -%}
-<link rel="stylesheet" href="{{ _sources.font_awesome }}" >
-
-{%- include head/custom.html -%}
+{%- if page.image -%}{%- else -%}{%- assign _seo_fallback = true -%}{%- endif -%}
+{% seo %}
+{%- if _seo_fallback %}
+<meta property="og:image" content="{{ site.author.avatar | absolute_url }}">
+<meta name="twitter:image" content="{{ site.author.avatar | absolute_url }}">
+{%- endif %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32x32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="manifest" href="{{ '/assets/site.webmanifest' | relative_url }}">
+<meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1715" media="(prefers-color-scheme: dark)">

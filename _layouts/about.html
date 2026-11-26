@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="page container container--narrow">
+  <header class="about-header">
+    <img class="about-header__photo" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="128" height="128">
+    <div>
+      <h1 class="page-title">{{ site.author.name }}</h1>
+      <p class="about-header__bio">{{ site.author.bio }}</p>
+      {%- include social-links.html no_rss=true -%}
+    </div>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

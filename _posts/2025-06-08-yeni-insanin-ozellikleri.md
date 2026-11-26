@@ -1,9 +1,7 @@
 ---
 title: Yeni İnsan'ın Özellikleri
-article_header:
-  background_image:
-    gradient: 'linear-gradient(135deg, rgba(170, 39, 39, 0.7), rgba(37, 143, 51, 0.92))'
-    src: /assets/images/posts/ascended.jpg
+image: /assets/images/posts/ascended.jpg
+series: fromm
 tags: books
 ---
 

@@ -1,0 +1,23 @@
+---
+layout: default
+title: Tüm Yazılar
+permalink: /yazilar/
+redirect_from:
+  - /archive.html
+---
+<div class="container container--narrow archive">
+  <header class="page-header">
+    <h1 class="page-title">Tüm Yazılar</h1>
+    <p class="page-lead">{{ site.posts | size }} yazı, 2021'den bugüne.</p>
+  </header>
+
+  {%- assign _tags = site.tags | sort -%}
+  <div class="tag-filter" role="group" aria-label="Etikete göre süz">
+    <button class="tag tag--filter" type="button" data-filter="" aria-pressed="true">Tümü <span>{{ site.posts | size }}</span></button>
+    {%- for t in _tags -%}
+    <button class="tag tag--filter" type="button" data-filter="{{ t[0] }}" data-slug="{{ t[0] | slugify }}" aria-pressed="false">{{ t[0] }} <span>{{ t[1] | size }}</span></button>
+    {%- endfor -%}
+  </div>
+
+  {%- include post-list.html posts=site.posts -%}
+</div>

@@ -1,0 +1,3 @@
+# Display names for post series. A post joins a series with `series: <key>`
+# in its front matter; posts in a series link to each other.
+fromm: Erich Fromm Üzerine

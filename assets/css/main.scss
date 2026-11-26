@@ -1,8 +1,0 @@
----
-# Light theme. Skin comes from text_skin in _config.yml.
----
-
-@import
-  "skins/{{ site.text_skin | default: site.data.variables.default.text_skin }}",
-  "skins/highlight/{{ site.highlight_theme | default: site.data.variables.default.highlight_theme }}",
-  "site";

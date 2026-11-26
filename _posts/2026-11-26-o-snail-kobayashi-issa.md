@@ -1,7 +1,5 @@
 ---
 title: O Snail - Kobayashi Issa
-article_header:
-  type: article
 tags: poetry
 ---
 

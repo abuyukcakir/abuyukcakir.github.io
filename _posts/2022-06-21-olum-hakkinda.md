@@ -1,8 +1,7 @@
 ---
 title: Ölüm Hakkında
-article_header:
-  background_image:
-    src: /assets/images/posts/death-related.jpg
+image: /assets/images/posts/death-related.jpg
+status: devam-ediyor
 tags: stoic spiritual stance
 ---
 

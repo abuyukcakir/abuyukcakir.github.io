@@ -1,0 +1,11 @@
+<section class="author-card" aria-label="Yazar">
+  <a href="{{ site.author.url | relative_url }}" class="author-card__photo">
+    <img src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="72" height="72" loading="lazy">
+  </a>
+  <div class="author-card__body">
+    <p class="author-card__label">Yazar</p>
+    <p class="author-card__name"><a href="{{ site.author.url | relative_url }}">{{ site.author.name }}</a></p>
+    <p class="author-card__bio">{{ site.author.bio }}</p>
+    {%- include social-links.html no_rss=true class="social-links--small" -%}
+  </div>
+</section>

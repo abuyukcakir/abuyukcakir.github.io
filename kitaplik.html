@@ -1,0 +1,51 @@
+---
+layout: default
+title: Kitaplık
+permalink: /kitaplik/
+description: Bende en çok iz bırakan kitaplar ve kitaplar üzerine yazdıklarım.
+---
+<article class="page container container--narrow">
+  <header class="page-header">
+    <h1 class="page-title">Kitaplık</h1>
+    <p class="page-lead">Bende en çok yer etmiş, isimlerini görmenin bile bünyeme gayriihtiyari bir haz getirdiği kitaplar. Bazıları gerçekten şaheser oldukları için, bazıları ise daha kişisel sebeplerle burada.</p>
+  </header>
+
+  {%- assign _book_posts = site.tags.books -%}
+  {%- if _book_posts -%}
+  <section class="shelf">
+    <h2 class="section-title">Kitaplar üzerine yazdıklarım</h2>
+    <ul class="post-list post-list--plain">
+      {%- for p in _book_posts -%}
+      <li class="post-item">
+        <time class="post-item__date" datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y' }}</time>
+        <div class="post-item__body"><a class="post-item__title" href="{{ p.url | relative_url }}">{{ p.title }}</a></div>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+  {%- endif -%}
+
+  {%- assign _shelves = "fiction:Kurgu,nonfiction:Kurgu dışı" | split: "," -%}
+  {%- for shelf in _shelves -%}
+    {%- assign _key = shelf | split: ":" | first -%}
+    {%- assign _label = shelf | split: ":" | last -%}
+  <section class="shelf">
+    <h2 class="section-title">{{ _label }}</h2>
+    <ol class="book-list">
+      {%- for b in site.data.books[_key] -%}
+      <li class="book">
+        {%- if b.post -%}<a class="book__title" href="{{ b.post | relative_url }}">{{ b.title }}</a>{%- else -%}<span class="book__title">{{ b.title }}</span>{%- endif -%}
+        <span class="book__author">{{ b.author }}</span>
+      </li>
+      {%- endfor -%}
+    </ol>
+  </section>
+  {%- endfor -%}
+
+  {%- if site.social.goodreads -%}
+  <aside class="note">
+    Daha önce neler okuduğumu ve bugünlerde ne okuduğumu <a href="{{ site.social.goodreads }}" rel="noopener" target="_blank">Goodreads sayfamdan</a> takip edebilirsin.
+    Bu listedeki kitapları sevdiysen ve benim de hoşlanacağımı düşündüğün bir kitap varsa, sosyal medyadan yazman yeterli.
+  </aside>
+  {%- endif -%}
+</article>

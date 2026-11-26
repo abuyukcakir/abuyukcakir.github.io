@@ -1,8 +1,7 @@
 ---
 title: Zen ve Satori
-article_header:
-  background_image:
-    src: /assets/images/posts/zen-satori.jpg
+image: /assets/images/posts/zen-satori.jpg
+series: fromm
 tags: books
 ---
 

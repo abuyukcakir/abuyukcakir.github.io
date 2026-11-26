@@ -1,9 +1,6 @@
 ---
 title: Odaklanmak
-article_header:
-  background_image:
-    gradient: 'linear-gradient(135deg, rgba(211, 224, 230, 0.88), rgba(185, 28, 28, 0.84))'
-    src: /assets/images/posts/focus.jpg
+image: /assets/images/posts/focus.jpg
 tags: books
 ---
 

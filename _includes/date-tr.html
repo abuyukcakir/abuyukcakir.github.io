@@ -1,0 +1,15 @@
+{%- comment -%}
+  Turkish date. Usage: {% include date-tr.html date=page.date %}
+  Optional: short=true -> "26 Kas", no_year=true -> "26 Kasım"
+{%- endcomment -%}
+{%- assign _months = "Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık" | split: "," -%}
+{%- assign _months_short = "Oca,Şub,Mar,Nis,May,Haz,Tem,Ağu,Eyl,Eki,Kas,Ara" | split: "," -%}
+{%- assign _m = include.date | date: "%-m" | minus: 1 -%}
+{%- assign _d = include.date | date: "%-d" -%}
+{%- if include.short -%}
+{{ _d }} {{ _months_short[_m] }}
+{%- elsif include.no_year -%}
+{{ _d }} {{ _months[_m] }}
+{%- else -%}
+{{ _d }} {{ _months[_m] }} {{ include.date | date: "%Y" }}
+{%- endif -%}

@@ -1,0 +1,9 @@
+{%- assign s = site.social -%}
+<ul class="social-links{% if include.class %} {{ include.class }}{% endif %}">
+  {%- if s.x %}<li><a href="https://x.com/{{ s.x }}" rel="me noopener" target="_blank" aria-label="X" title="X">{% include icon.html name="x" %}</a></li>{% endif -%}
+  {%- if s.linkedin %}<li><a href="https://www.linkedin.com/in/{{ s.linkedin }}" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn">{% include icon.html name="linkedin" %}</a></li>{% endif -%}
+  {%- if s.github %}<li><a href="https://github.com/{{ s.github }}" rel="me noopener" target="_blank" aria-label="GitHub" title="GitHub">{% include icon.html name="github" %}</a></li>{% endif -%}
+  {%- if s.youtube %}<li><a href="{{ s.youtube }}" rel="me noopener" target="_blank" aria-label="YouTube" title="YouTube">{% include icon.html name="youtube" %}</a></li>{% endif -%}
+  {%- if s.goodreads %}<li><a href="{{ s.goodreads }}" rel="me noopener" target="_blank" aria-label="Goodreads" title="Goodreads">{% include icon.html name="book" %}</a></li>{% endif -%}
+  {%- unless include.no_rss %}<li><a href="{{ '/feed.xml' | relative_url }}" aria-label="RSS" title="RSS">{% include icon.html name="rss" %}</a></li>{% endunless -%}
+</ul>

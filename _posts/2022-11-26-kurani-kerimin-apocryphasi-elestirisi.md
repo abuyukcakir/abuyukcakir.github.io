@@ -1,8 +1,6 @@
 ---
 title: Bir Kitap Eleştirisi - Kur'an-ı Kerim'in Apocrypha'sı
-article_header:
-  background_image:
-    src: /assets/images/posts/apocrypha-book.jpg
+image: /assets/images/posts/apocrypha-book.jpg
 tags: books esoterism
 ---
 

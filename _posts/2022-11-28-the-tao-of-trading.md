@@ -1,8 +1,6 @@
 ---
 title: Kendime Notlar - The Tao of Trading
-article_header:
-  background_image:
-    src: /assets/images/posts/tao-of-trading.jpg
+image: /assets/images/posts/tao-of-trading.jpg
 tags: books economics
 ---
 

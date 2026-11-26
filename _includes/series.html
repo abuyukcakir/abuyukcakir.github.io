@@ -1,0 +1,20 @@
+{%- comment -%}
+  Posts sharing the same `series:` front matter value, oldest first.
+  Series display names live in _data/series.yml.
+{%- endcomment -%}
+{%- assign _series_posts = site.posts | where: "series", page.series | reverse -%}
+{%- assign _series_name = site.data.series[page.series] | default: page.series -%}
+{%- if _series_posts.size > 1 -%}
+<details class="series">
+  <summary>
+    <span class="series__label">Seri</span>
+    <span class="series__name">{{ _series_name }}</span>
+    {%- for p in _series_posts -%}{%- if p.url == page.url -%}<span class="series__count">{{ forloop.index }} / {{ _series_posts.size }}</span>{%- endif -%}{%- endfor -%}
+  </summary>
+  <ol>
+    {%- for p in _series_posts -%}
+    <li>{%- if p.url == page.url -%}<span aria-current="page">{{ p.title }}</span>{%- else -%}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{%- endif -%}</li>
+    {%- endfor -%}
+  </ol>
+</details>
+{%- endif -%}

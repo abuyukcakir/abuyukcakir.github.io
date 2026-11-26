@@ -1,0 +1,27 @@
+{%- comment -%}
+  Posts grouped by year. Usage: {% include post-list.html posts=site.posts excerpts=true %}
+  Each item carries data-tags so the archive page can filter by tag.
+{%- endcomment -%}
+{%- assign _by_year = include.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for year in _by_year -%}
+<section class="post-year">
+  <h2 class="post-year__title">{{ year.name }}</h2>
+  <ul class="post-list">
+    {%- for p in year.items -%}
+    <li class="post-item" data-tags="{{ p.tags | join: ' ' }}">
+      <time class="post-item__date" datetime="{{ p.date | date_to_xmlschema }}">{% include date-tr.html date=p.date no_year=true %}</time>
+      <div class="post-item__body">
+        <a class="post-item__title" href="{{ p.url | relative_url }}">{{ p.title }}</a>
+        {%- if include.excerpts -%}
+          {%- if p.description -%}
+            <p class="post-item__excerpt">{{ p.description }}</p>
+          {%- elsif p.content contains site.excerpt_separator -%}
+            <p class="post-item__excerpt">{{ p.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p>
+          {%- endif -%}
+        {%- endif -%}
+      </div>
+    </li>
+    {%- endfor -%}
+  </ul>
+</section>
+{%- endfor -%}

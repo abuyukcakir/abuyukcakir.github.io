@@ -1,8 +1,6 @@
 ---
 title: Kehf, Deontoloji ve Consequentialism
-article_header:
-  background_image:
-    src: /assets/images/posts/musa-hizir.jpg
+image: /assets/images/posts/musa-hizir.jpg
 tags: stoic spiritual ethics
 ---
 

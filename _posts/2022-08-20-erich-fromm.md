@@ -1,8 +1,7 @@
 ---
 title: Erich Fromm
-article_header:
-  background_image:
-    src: /assets/images/posts/fromm.jpg
+image: /assets/images/posts/fromm.jpg
+series: fromm
 tags: books
 ---
 

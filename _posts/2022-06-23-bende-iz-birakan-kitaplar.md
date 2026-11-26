@@ -1,8 +1,6 @@
 ---
 title: Bende İz Bırakan Kitaplar
-article_header:
-  background_image:
-    src: /assets/images/posts/books.jpg
+image: /assets/images/posts/books.jpg
 tags: books
 ---
 

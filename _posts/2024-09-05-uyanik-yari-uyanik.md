@@ -1,9 +1,7 @@
 ---
 title: Uyanık ve Yarı Uyanık
-article_header:
-  background_image:
-    gradient: 'linear-gradient(135deg, rgba(44, 166, 214, 0.4), rgba(24, 88, 18, 0.84))'
-    src: /assets/images/posts/awake.jpg
+image: /assets/images/posts/awake.jpg
+series: fromm
 tags: books
 ---
 

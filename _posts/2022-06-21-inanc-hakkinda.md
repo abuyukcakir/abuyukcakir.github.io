@@ -1,7 +1,5 @@
 ---
 title: İnanç Hakkında
-article_header:
-  type: article
 tags: stoic spiritual stance
 ---
 

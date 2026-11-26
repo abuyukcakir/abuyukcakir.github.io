@@ -1,0 +1,57 @@
+# Kitaplık. Add a book by adding a line; `post:` (optional) links to a
+# post about that book, e.g. post: /2022/11/28/the-tao-of-trading.html
+fiction:
+  - title: Yüzyıllık Yalnızlık
+    author: Gabriel García Márquez
+  - title: Suskunlar
+    author: İhsan Oktay Anar
+  - title: Puslu Kıtalar Atlası
+    author: İhsan Oktay Anar
+  - title: Amat
+    author: İhsan Oktay Anar
+  - title: Zorba
+    author: Nikos Kazancakis
+  - title: Mülksüzler
+    author: Ursula K. Le Guin
+  - title: Norwegian Wood
+    author: Haruki Murakami
+  - title: Yeraltından Notlar
+    author: Fyodor Dostoyevski
+  - title: Toza Sor
+    author: John Fante
+  - title: The Catcher in the Rye
+    author: J. D. Salinger
+  - title: Tutunamayanlar
+    author: Oğuz Atay
+  - title: Saatleri Ayarlama Enstitüsü
+    author: Ahmet Hamdi Tanpınar
+  - title: A'mâk-ı Hayâl
+    author: Filibeli Ahmed Hilmi
+  - title: Koku
+    author: Patrick Süskind
+  - title: Zen ve Motosiklet Bakım Sanatı
+    author: Robert M. Pirsig
+
+nonfiction:
+  - title: Surely You're Joking, Mr. Feynman!
+    author: Richard Feynman
+  - title: What Do You Care What Other People Think?
+    author: Richard Feynman
+  - title: Behave
+    author: Robert Sapolsky
+  - title: Why We Sleep
+    author: Matthew Walker
+  - title: The Man Who Mistook His Wife for a Hat
+    author: Oliver Sacks
+  - title: Chaos
+    author: James Gleick
+  - title: The Secret Teachings of All Ages
+    author: Manly P. Hall
+  - title: Gödel, Escher, Bach
+    author: Douglas Hofstadter
+  - title: The Emperor's New Mind
+    author: Roger Penrose
+  - title: The Book of Five Rings
+    author: Miyamoto Musashi
+  - title: Kur'an
+    author: Allah'u Teâlâ

@@ -1,0 +1,9 @@
+{%- assign _url = page.url | absolute_url -%}
+{%- capture _text %}{{ page.title }} — {{ site.title }}{% endcapture -%}
+<div class="share">
+  <span class="share__label">Paylaş</span>
+  <a class="share__btn" href="https://x.com/intent/post?text={{ _text | url_encode }}&url={{ _url | url_encode }}{% if site.social.x %}&via={{ site.social.x }}{% endif %}" target="_blank" rel="noopener">{% include icon.html name="x" %}<span>X</span></a>
+  <a class="share__btn" href="https://wa.me/?text={{ _text | append: ' ' | append: _url | url_encode }}" target="_blank" rel="noopener">{% include icon.html name="message" %}<span>WhatsApp</span></a>
+  <a class="share__btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ _url | url_encode }}" target="_blank" rel="noopener">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a>
+  <button class="share__btn js-copy-link" type="button" data-url="{{ _url }}">{% include icon.html name="link" %}<span>Bağlantıyı kopyala</span></button>
+</div>
